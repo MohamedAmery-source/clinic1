@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap');
+
+:root{
+    --primary: #2c7fb8;
+    --dark: #253237;
+    --light: #f8f9fa;
+    --border-radius: 8px;
+}
+
+html,body{
+    font-family: 'Tajawal', sans-serif;
+    direction: rtl;
+    margin:0;
+    padding:0;
+    background:#f5f7fa;
+    color:var(--dark);
+}
+
+.container{ max-width:1200px; margin:0 auto; padding:0 16px; }
+
+/* Header */
+.site-header{ background:#fff; box-shadow:0 4px 8px rgba(0,0,0,0.05); position:sticky; top:0; z-index:50; }
+.header-inner{ display:flex; align-items:center; justify-content:space-between; padding:12px 0; }
+.logo{ display:flex; align-items:center; gap:12px; }
+.logo .icon{ color:var(--primary); font-size:1.6rem; }
+.main-nav a{ margin-left:12px; text-decoration:none; color:var(--dark); }
+.btn{ padding:6px 12px; border-radius:6px; background:#fff; border:1px solid var(--primary); color:var(--primary); text-decoration:none; display:inline-block; }
+.btn-primary{ padding:8px 14px; background:var(--primary); color:#fff; border-radius:6px; text-decoration:none; display:inline-block; }
+.btn-outline{ padding:6px 12px; border-radius:6px; border:1px solid #ddd; background:#fff; }
+
+/* ألوان الوضع الليلي */
+body.dark-mode {
+  background-color: #121212;
+  color: #ffffff;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* ألوان الأزرار */
+button.dark-mode {
+  background-color: #1e1e1e;
+  color: #ffffff;
+  border: 1px solid #444;
+}
+
+/* ألوان الروابط */
+a.dark-mode {
+  color: #007bff;
+}
+
+/* ألوان الخلفية للعناصر */
+.card.dark-mode {
+  background-color: #1e1e1e;
+  border: 1px solid #333;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+/* Main */
+.main-content{ padding:28px 0; }
+
+/* Sections */
+.hero{ background:linear-gradient(135deg,var(--primary),#7fcdbb); color:#fff; padding:36px; border-radius:12px; text-align:center; margin-bottom:20px; }
+.hero-inner{ display:flex; justify-content:space-between; gap:20px; align-items:center; }
+.hero-text{ text-align:right; }
+.hero-side{ text-align:left; }
+.section{ margin-bottom:20px; }
+.grid{ display:grid; grid-template-columns: repeat(auto-fill,minmax(240px,1fr)); gap:16px; }
+.card{ background:#fff; padding:16px; border-radius:8px; box-shadow:0 6px 14px rgba(0,0,0,0.05); }
+.accent{ color:var(--primary); font-weight:600; }
+.muted{ color:#6c757d; }
+
+/* Footer */
+.site-footer{ background:#253237; color:#fff; padding:32px 0; margin-top:28px; }
+.footer-grid{ display:grid; grid-template-columns: repeat(auto-fit,minmax(160px,1fr)); gap:16px; align-items:start; }
+
+/* Forms */
+label{ display:block; margin:8px 0 4px; }
+input[type="text"], input[type="date"], input[type="time"], input[type="tel"], select{ width:100%; padding:8px; border-radius:6px; border:1px solid #e6e6e6; }
+
+/* Dashboard */
+.grid-3{ display:grid; grid-template-columns: 1fr 2fr; gap:16px; }
+.card .appt{ border-bottom:1px solid #eee; padding:8px 0; }
+
+/* Messages */
+.messages{ max-height:320px; overflow:auto; display:flex; flex-direction:column; gap:8px; }
+.message{ padding:10px; border-radius:10px; max-width:80%; }
+.message-sent{ background:var(--primary); color:#fff; align-self:flex-start; }
+.message-received{ background:#e9ecef; color:#333; align-self:flex-end; }
+
+/* Helpers */
+.inline-form{ display:inline-block; margin:0; }
+.btn-logout{ background:transparent; border:none; color:#c0392b; cursor:pointer; }
+.alert.success{ background:#e6ffed; color:#155724; padding:10px; border-radius:6px; margin-bottom:12px; }
